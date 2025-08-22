@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bookmarks</title>
+<style>
+  :root { --icon-size: 76px; --gap: 16px; }
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    min-height: 100vh;
+    background: #0f1115;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    grid-template-rows: repeat(3, auto);   /* 3 rows */
+    gap: 24px;
+    padding: 24px 300px 200px 300px; /* Added 80px bottom padding */
+  }
+
+  .screen {
+    padding: 24px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.06);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35),
+                inset 0 1px 0 rgba(255,255,255,0.08);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(var(--icon-size), 1fr));
+    gap: var(--gap);
+    justify-items: center;
+  }
+
+  .icon {
+    display: grid;
+    gap: 8px;
+    justify-items: center;
+    text-decoration: none;
+    color: #e7e9ee;
+  }
+
+  h1 {
+    margin: 0 0 16px 0;
+    color: #e7e9ee;
+  }
+
+  .icon img {
+    width: var(--icon-size);
+    height: var(--icon-size);
+    object-fit: cover;
+    border-radius: 22%;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+    transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
+  }
+
+  .icon:hover img,
+  .icon:focus img {
+    transform: translateY(-2px) scale(1.03);
+    filter: saturate(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.45);
+    outline: none;
+  }
+
+  .label {
+    font-size: 12px;
+    opacity: .9;
+    text-shadow: 0 1px 2px rgba(0,0,0,.6);
+  }
+
+  .page-title {
+    color: #e7e9ee;
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: repeat(3, var(--icon-size)); }
+    .container { grid-template-columns: 1fr; grid-template-rows: auto; }
+  }
+</style>
+</head>
+<body>
+  <h1 class="page-title">Bookmarks</h1>
+  <div class="container">
+    <!-- Icons are 300x300 with 400x400 bgs -->
+
+
+
+
+
+    <main class="screen" aria-label="App icons">
+      <h1>Bootup</h1>
+      <div class="grid"> 
+        <a class="icon" href="https://calendar.google.com/calendar/u/0/r" aria-label="YT Studio">
+          <img src="calendar.png" alt="YT Studio" />
+          <span class="label">Calendar</span>
+        </a>
+        <a class="icon" href="https://music.youtube.com" aria-label="Music">
+          <img src="YTMusic.png" alt="Music" />
+          <span class="label">YT Music</span>
+        </a>
+        <a class="icon" href="https://chatgpt.com/" aria-label="Music">
+          <img src="chatgpt.png" alt="Music" />
+          <span class="label">ChatGPT</span>
+        </a>
+        <a class="icon" href="https://drive.google.com/drive/" aria-label="Music">
+          <img src="drive.png" alt="Music" />
+          <span class="label">Grassy</span>
+        </a>
+      </div>
+    </main>
+
+
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+    <main class="screen" aria-label="App icons"><h1>Section</h1><div class="grid"> ... same icons ... </div></main>
+
+  </div>
+</body>
+</html>
